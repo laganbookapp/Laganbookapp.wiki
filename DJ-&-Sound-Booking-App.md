@@ -1,22 +1,22 @@
-# DJ & Sound Booking App – Bookings, Equipment aur Crew
+# DJ & Sound Booking App – Bookings, Equipment and Crew
 
-DJ aur sound providers ke liye ek hi date par kai shows aati hain. Speaker, mixer, mic, lights aur generator ki planning gadbad ho jaye to last minute par dikkat hoti hai. [[LaganBook DJ & Sound Booking](https://www.laganbook.com/solutions/dj-sound)](https://www.laganbook.com/solutions/dj-sound) is kaam ko simple banata hai.
+DJ and sound providers often have several shows on the same date. If speakers, mixers, mics, lights and generators are not planned well, problems show up at the last minute. [[LaganBook DJ & Sound Booking](https://www.laganbook.com/solutions/dj-sound)](https://www.laganbook.com/solutions/dj-sound) keeps it simple.
 
-## Kya kar sakte hain
+## What you can do
 
-- **Booking diary:** enquiry se confirm booking tak sab record.
-- **Clash alert:** peak muhurat par same set ya equipment do jagah commit na ho.
-- **Equipment tracking:** speaker, mixer, truss, lights aur cables ka stock aur repair status.
-- **Crew duty roster:** sound engineer, helper aur driver ki duty assign karein.
-- **Quotation:** WhatsApp par branded PDF aur advance receipt.
-- **Payment follow-up:** balance due ke liye reminder aur UPI QR.
-- **Profit privacy:** staff ko kaam dein, par rates aur profit hidden rakhein.
-- **Offline mode:** marriage lawn ya farmhouse mein bina internet bhi entry.
+- **Booking diary:** every enquiry and confirmed booking in one place.
+- **Clash alerts:** avoid committing the same set or equipment to two events on a peak date.
+- **Equipment tracking:** stock and repair status for speakers, mixers, truss, lights and cables.
+- **Crew duty roster:** assign sound engineers, helpers and drivers.
+- **Quotations:** branded PDFs and advance receipts on WhatsApp.
+- **Payment follow-ups:** balance reminders with a UPI QR.
+- **Profit privacy:** let staff work without seeing your rates and profit.
+- **Offline mode:** keep recording entries at marriage lawns and farmhouses with no internet.
 
-## Kaun use kar sakta hai
+## Who can use it
 
-DJ, sound rental, live band, anchor, LED wall aur lighting providers.
+DJs, sound rental providers, live bands, anchors, and LED wall and lighting providers.
 
 Related: [[Live Artists & Anchors](https://www.laganbook.com/solutions/live-entertainment)](https://www.laganbook.com/solutions/live-entertainment), [[LED Video Wall](https://www.laganbook.com/solutions/led-videowall)](https://www.laganbook.com/solutions/led-videowall)
 
-Wapas: [[Home](https://claude.ai/chat/Home)](Home)
+Back to [[Home](https://claude.ai/chat/Home)](Home)
