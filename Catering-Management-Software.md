@@ -1,18 +1,18 @@
-# Catering Management Software – Menu, Plates aur Payments
+# Catering Management Software – Menus, Plates and Payments
 
-Catering aur halwai business mein menu, plate count, advance aur staff ka hisaab rakhna padta hai. [[LaganBook Catering Management](https://www.laganbook.com/solutions/catering-food)](https://www.laganbook.com/solutions/catering-food) in sabko ek app mein laata hai.
+Caterers and halwai businesses have to track menus, plate counts, advances and staff. [[LaganBook Catering Management](https://www.laganbook.com/solutions/catering-food)](https://www.laganbook.com/solutions/catering-food) brings all of this into one app.
 
 ## Features
 
-- **Booking aur event details:** date, venue, ritual aur guest details ek slip mein.
-- **Plate aur pax units:** plate, pax aur custom units mein rate card.
-- **Quotation PDF:** menu aur rate ke saath WhatsApp par bhejein.
-- **Advance aur balance:** UPI QR se token lein, baaki ka reminder bhejein.
-- **Expense tracking:** raw material, labor wages aur fuel ka event-wise hisaab.
-- **Profit & loss:** har event ka net profit dekhein.
-- **Staff roster:** cooks, helpers aur drivers ki duty.
-- **GST / non-GST bill:** Hindi ya English mein.
+- **Bookings and event details:** date, venue, ritual and guest details on one booking slip.
+- **Plate and pax units:** rate cards in plates, pax or custom units.
+- **Quotation PDFs:** share menus and rates on WhatsApp.
+- **Advance and balance:** collect tokens with a UPI QR and send reminders for the rest.
+- **Expense tracking:** raw material, labor wages and fuel, event by event.
+- **Profit & loss:** see the net profit of every event.
+- **Staff roster:** assign duties to cooks, helpers and drivers.
+- **GST and non-GST billing:** in Hindi or English.
 
-Aur jaanein: [[Profit & Loss Reports](https://www.laganbook.com/features/profit-loss-tax-reports)](https://www.laganbook.com/features/profit-loss-tax-reports)
+Learn more: [[Profit & Loss Reports](https://www.laganbook.com/features/profit-loss-tax-reports)](https://www.laganbook.com/features/profit-loss-tax-reports)
 
-Wapas: [[Home](https://claude.ai/chat/Home)](Home)
+Back to [[Home](https://claude.ai/chat/Home)](Home)
