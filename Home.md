@@ -1,12 +1,12 @@
 # LaganBook – Event Management App for India
 
-**LaganBook** event service providers ke liye ek mobile app hai, jisse aap booking, quotation, billing, stock, payment aur team ka kaam ek hi jagah manage kar sakte hain.
+**LaganBook** is a mobile app for event service providers. It brings bookings, quotations, billing, stock, payments and team management into one place.
 
 Website: [[laganbook.com](https://www.laganbook.com/)](https://www.laganbook.com)
 
-## Ye app kiske liye hai?
+## Who is it for?
 
-Tent house, DJ & sound, catering, decorators, photographers, wedding planners, banquet halls, brass band, generator rental, LED wall, furniture rental, bridal makeup, mehndi artists aur aur bhi kai event services ke liye.
+Tent houses, DJ & sound providers, caterers, decorators, photographers, wedding planners, banquet halls, brass bands, generator rentals, LED wall rentals, furniture rentals, bridal makeup and mehndi artists, and many more event services across India.
 
 ## Wiki Pages
 
@@ -17,14 +17,14 @@ Tent house, DJ & sound, catering, decorators, photographers, wedding planners, b
 - [[Features](https://claude.ai/chat/Features)](Features)
 - [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
 
-## Aapko kya milta hai?
+## What You Get
 
-- Booking calendar aur double-booking alert
-- WhatsApp par quotation PDF aur UPI QR
-- GST aur non-GST bill
-- Stock, gate pass aur return check
-- Party khata, expense aur profit & loss
-- Staff login, bina rates aur profit dikhaye
+- Booking calendar with double-booking alerts
+- WhatsApp quotation PDFs with UPI QR
+- GST and non-GST billing
+- Stock, gate pass and return checks
+- Party khata, expenses and profit & loss
+- Staff logins that keep your rates and profit private
 - Offline mode
 
 ## Links
