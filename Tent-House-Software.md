@@ -1,22 +1,22 @@
-# Tent House Software – Booking, Stock aur Kiraya Khata
+# Tent House Software – Bookings, Stock and Rental Khata
 
-Tent house ka kaam seasonal hota hai. Lagan ke peak dino mein ek din mein kai bookings aati hain, aur diary ya Excel mein stock ka hisaab rakhna mushkil ho jaata hai. [[LaganBook Tent House Software](https://www.laganbook.com/solutions/tent-house)](https://www.laganbook.com/solutions/tent-house) isi problem ke liye banaya gaya hai.
+Tent house work is seasonal. On peak wedding dates, many bookings arrive in a single day, and tracking stock in a diary or Excel sheet gets difficult. [[LaganBook Tent House Software](https://www.laganbook.com/solutions/tent-house)](https://www.laganbook.com/solutions/tent-house) is built for exactly this.
 
-## Tent house owners ko kya milta hai
+## What tent house owners get
 
-- **Booking calendar:** kis date par kitna maal kahan gaya, sab ek jagah dikhta hai.
-- **Stock clash alert:** jo maal pehle se book hai, wahi dobara book hone par alert aata hai.
-- **Item aur rate setup:** apne items, units (SqFt, Rft, Nag, Sets, Day) aur seasonal rate khud set karein.
-- **Gate pass:** godown se truck loading ka digital gate pass aur wapsi par return check.
-- **Missing aur damage:** gayab ya tootey items ka charge seedha final bill mein.
-- **Sub-renting:** maal kam pade to bahar se liya hua maal alag record karein.
-- **Party khata:** bahi khata aur kiraya register ki jagah digital khata.
-- **WhatsApp quotation:** PDF quotation aur UPI QR client ko turant bhejein.
+- **Booking calendar:** see what stock is going where on every date.
+- **Stock clash alerts:** get warned if items are already booked for the same date.
+- **Item and rate setup:** define your own items, units (SqFt, Rft, Nag, Sets, Day) and seasonal rates.
+- **Gate pass:** digital truck loading slip from the godown, plus a return check after the event.
+- **Missing and damage charges:** add them straight to the final bill.
+- **Sub-renting:** record material hired from outside when your stock runs short.
+- **Party khata:** a digital replacement for the bahi khata and rental register.
+- **WhatsApp quotations:** send PDF quotes with a UPI QR to clients instantly.
 
-## Stock ke status
+## Stock status tracking
 
-Available, On-Rent, Missing, Damaged, In-Repair aur Scrap. Multiple godown bhi manage ho sakte hain.
+Available, On-Rent, Missing, Damaged, In-Repair and Scrap, across multiple godowns.
 
-Aur jaanein: [[Stock & Gate Pass feature](https://www.laganbook.com/features/stock-gate-pass)](https://www.laganbook.com/features/stock-gate-pass)
+Learn more: [[Stock & Gate Pass feature](https://www.laganbook.com/features/stock-gate-pass)](https://www.laganbook.com/features/stock-gate-pass)
 
-Wapas: [[Home](https://claude.ai/chat/Home)](Home)
+Back to [[Home](https://claude.ai/chat/Home)](Home)
